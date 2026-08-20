@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crops</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 🔍 Search Bar -->
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Search crops...">
+  </div>
+
+  <!-- ✅ Search Results (hidden by default) -->
+  <div id="search-results" class="search-results" style="display: none;"></div>
+
+  <!-- Crop Cards -->
+  <div class="cards" id="cards"></div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <button id="backbtn">Back</button>
+    <span id="pageInfo"></span>
+    <button id="nextBtn">Next</button>
+  </div>
+
+  <!-- Info Panel -->
+  <div id="user-info-panel" class="user-info-panel" style="display:none;">
+    <div class="user-info-left">
+      <img id="user-info-img" src="" alt="Crop image">
+    </div>
+    <div class="user-info-right">
+      <h2 id="user-info-name"></h2>
+      <div id="user-info-details"></div>
+    </div>
+    <button id="close-user-info">Close</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

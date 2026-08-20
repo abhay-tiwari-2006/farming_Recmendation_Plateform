@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S POWER — Agriculture Seeds & Plants</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="public/css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#home" class="logo">S <span>POWER</span></a>
+
+    <nav class="nav" aria-label="Primary">
+      <button class="nav__toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Open menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul id="primary-menu" class="nav__list">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#seeds">Seeds</a></li>
+        <li><a href="#weather">Weather</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#account" class="account" id="accountLink">User account</a></li>
+        <li><a href="public/pages/login.html" class="login-link" id="loginLink" style="display: none;">Login</a></li>
+        <li><a href="#" class="logout-link" id="logoutLink" style="display: none;">Logout</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<aside class="socials" aria-label="Social links">
+  <a href="#" aria-label="Twitter" class="icon twitter">X</a>
+  <a href="https://www.linkedin.com/in/abhay-singh-9143b0344?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" aria-label="LinkedIn" class="icon linkedin">In</a>
+  <a href="#" aria-label="Facebook" class="icon facebook">f</a>
+  <a href="https://www.instagram.com/abhay221singh" aria-label="Instagram" class="icon instagram">I</a>
+</aside>
+
+<main id="home" class="hero" role="main">
+  <div class="hero__bg" role="img" aria-label="Seedling sprouting in soil"></div>
+  <div class="container hero__content">
+    <p class="eyebrow">About</p>
+    <h1>Agriculture</h1>
+    <h2>Plant and seed</h2>
+    <p class="subtitle">Know more about how to grow agricultural seeds and plants.</p>
+    <div class="hero__cta">
+      <a href="#seeds" class="btn btn--primary">Explore seeds</a>
+      
+    </div>
+  </div>
+</main>
+
+<section id="seeds" class="section">
+  <div class="container">
+    <h2 class="text-center mb-8">Agricultural Seeds & Plants</h2>
+    
+    <!-- Crop Seasons -->
+    <div class="crop-seasons mb-12">
+      <div class="season-tabs">
+        <button class="season-tab active" data-season="rabi">Rabi Crops</button>
+        <button class="season-tab" data-season="kharif">Kharif Crops</button>
+      </div>
+      
+      <!-- Rabi Crops -->
+      <div class="season-content active" id="rabi-crops">
+        <h3 class="season-title">Rabi Crops (Winter Season)</h3>
+        <p class="season-desc">Sown in October-November, harvested in March-April</p>
+        
+        <!-- Food Crops -->
+        <div class="crop-category">
+          <h4 class="category-title">🌾 Food Crops</h4>
+          <div class="crops-grid">
+            <div class="crop-card">
+              <div class="crop-icon">🌾</div>
+              <h4>Wheat</h4>
+              <p>High-yielding varieties for winter cultivation</p>
+              <span class="crop-price">₹450/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🥕</div>
+              <h4>Carrot</h4>
+              <p>Nutritious root vegetable for winter</p>
+              <span class="crop-price">₹180/packet</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🥬</div>
+              <h4>Cabbage</h4>
+              <p>Cool season leafy vegetable</p>
+              <span class="crop-price">₹120/packet</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🧅</div>
+              <h4>Onion</h4>
+              <p>Essential kitchen crop for winter</p>
+              <span class="crop-price">₹200/packet</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🥔</div>
+              <h4>Potato</h4>
+              <p>Staple crop with high nutritional value</p>
+              <span class="crop-price">₹350/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🥬</div>
+              <h4>Spinach</h4>
+              <p>Iron-rich leafy green vegetable</p>
+              <span class="crop-price">₹80/packet</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Oilseed Crops -->
+        <div class="crop-category">
+          <h4 class="category-title">🫒 Oilseed Crops</h4>
+          <div class="crops-grid">
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Mustard</h4>
+              <p>Oilseed crop with good market demand</p>
+              <span class="crop-price">₹320/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌻</div>
+              <h4>Sunflower</h4>
+              <p>High oil content seed crop</p>
+              <span class="crop-price">₹280/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🥜</div>
+              <h4>Groundnut</h4>
+              <p>Dual purpose oil and protein crop</p>
+              <span class="crop-price">₹380/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Linseed</h4>
+              <p>Flax seed for oil and fiber</p>
+              <span class="crop-price">₹250/bag</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cash Crops -->
+        <div class="crop-category">
+          <h4 class="category-title">💰 Cash Crops</h4>
+          <div class="crops-grid">
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Sugarcane</h4>
+              <p>High-value cash crop for sugar production</p>
+              <span class="crop-price">₹450/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Cotton</h4>
+              <p>Fiber crop with high market value</p>
+              <span class="crop-price">₹520/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Tobacco</h4>
+              <p>Commercial crop for industrial use</p>
+              <span class="crop-price">₹600/bag</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Kharif Crops -->
+      <div class="season-content" id="kharif-crops">
+        <h3 class="season-title">Kharif Crops (Monsoon Season)</h3>
+        <p class="season-desc">Sown in June-July, harvested in September-October</p>
+        
+        <!-- Food Crops -->
+        <div class="crop-category">
+          <h4 class="category-title">🌾 Food Crops</h4>
+          <div class="crops-grid">
+            <div class="crop-card">
+              <div class="crop-icon">🌾</div>
+              <h4>Rice</h4>
+              <p>Staple food grain for monsoon season</p>
+              <span class="crop-price">₹280/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌽</div>
+              <h4>Maize</h4>
+              <p>High-energy cereal crop</p>
+              <span class="crop-price">₹320/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🫘</div>
+              <h4>Moong Dal</h4>
+              <p>Protein-rich pulse crop</p>
+              <span class="crop-price">₹180/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🫘</div>
+              <h4>Urad Dal</h4>
+              <p>Black gram for protein needs</p>
+              <span class="crop-price">₹200/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🫘</div>
+              <h4>Chana Dal</h4>
+              <p>Chickpea for protein and nutrition</p>
+              <span class="crop-price">₹220/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🫘</div>
+              <h4>Arhar Dal</h4>
+              <p>Pigeon pea for protein needs</p>
+              <span class="crop-price">₹240/bag</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Oilseed Crops -->
+        <div class="crop-category">
+          <h4 class="category-title">🫒 Oilseed Crops</h4>
+          <div class="crops-grid">
+            <div class="crop-card">
+              <div class="crop-icon">🥜</div>
+              <h4>Groundnut</h4>
+              <p>Oilseed and protein source</p>
+              <span class="crop-price">₹380/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌻</div>
+              <h4>Sunflower</h4>
+              <p>High oil content seed crop</p>
+              <span class="crop-price">₹280/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Soybean</h4>
+              <p>Protein and oil rich crop</p>
+              <span class="crop-price">₹320/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Sesame</h4>
+              <p>Oilseed with medicinal properties</p>
+              <span class="crop-price">₹400/bag</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cash Crops -->
+        <div class="crop-category">
+          <h4 class="category-title">💰 Cash Crops</h4>
+          <div class="crops-grid">
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Sugarcane</h4>
+              <p>Cash crop for sugar production</p>
+              <span class="crop-price">₹450/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Cotton</h4>
+              <p>Fiber crop with high market value</p>
+              <span class="crop-price">₹520/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Jute</h4>
+              <p>Natural fiber for packaging industry</p>
+              <span class="crop-price">₹180/bag</span>
+            </div>
+            <div class="crop-card">
+              <div class="crop-icon">🌿</div>
+              <h4>Tobacco</h4>
+              <p>Commercial crop for industrial use</p>
+              <span class="crop-price">₹600/bag</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- General Categories -->
+    <div class="general-categories">
+      <h3 class="text-center mb-6">Other Categories</h3>
+      <div class="grid-3">
+    <article class="card">
+      <h3>Vegetable seeds</h3>
+      <p>High-germination varieties for kitchen gardens and farms.</p>
+    </article>
+    <article class="card">
+      <h3>Fruit saplings</h3>
+      <p>Healthy, disease‑resistant saplings ready to plant.</p>
+    </article>
+    <article class="card">
+      <h3>Soil & nutrition</h3>
+      <p>Organic compost and micronutrients for better yield.</p>
+    </article>
+  </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="contact" class="section alt">
+  <div class="container">
+    <h3>Contact</h3>
+    <form class="contact-form" novalidate>
+      <div class="form-row">
+        <label>
+          <span>Name</span>
+          <input type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+      </div>
+      <label>
+        <span>Message</span>
+        <textarea rows="4" placeholder="How can we help?"></textarea>
+      </label>
+      <button class="btn btn--primary" type="submit">Send</button>
+    </form>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <div class="container">
+    
+
+
+
+
+<!-- Profile modal -->
+<div id="accountModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="accountTitle">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__dialog" role="document">
+    
+    <div class="container profile">
+      <div class="profile__left">
+        <div class="avatar" id="avatarPreview" role="img" aria-label="User avatar">
+          <img id="avatarImg" alt="Avatar"/>
+        </div>
+        <input id="avatarInput" type="file" accept="image/*" class="hidden"/>
+        <button class="btn btn--primary" id="avatarBtn">Upload photo</button>
+        <div class="profile__name-email">
+          <h4 id="displayName">Your name</h4>
+          <p id="displayEmail" class="muted">you@example.com</p>
+        </div>
+        <button class="btn btn--ghost" id="logoutInProfileBtn" style="margin-top:8px">Logout</button>
+      </div>
+
+      <div class="profile__right">
+        <h3 id="accountTitle">Profile Settings</h3>
+        <form id="profileForm" class="profile__form" autocomplete="on">
+          <div class="form-row">
+            <label>
+              <span>Name</span>
+              <input name="FirstName" type="text" placeholder="First name">
+            </label>
+            <label>
+              <span>Last Name</span>
+              <input name="Last Name" type="text" placeholder="Last Name">
+            </label>
+          </div>
+          <label>
+            <span>Phone Number</span>
+            <input name="phone" type="tel" inputmode="tel" placeholder="enter Phone Number">
+          </label>
+          <label>
+            <span>Address</span>
+            <input name="Address" type="text" placeholder="enter Address">
+          </label>
+          <label>
+            <span>Email ID</span>
+            <input name="Email" type="email" placeholder="Enter Email ID">
+          </label>
+          <label>
+            <span>Education</span>
+            <input name="Education" type="text" placeholder="Education">
+          </label>
+          <div class="form-row">
+            <label>
+              <span>State/Region</span>
+              <input name="State" type="text" placeholder="State">
+            </label>
+          </div>
+          <div class="profile__actions">
+            <button type="button" class="btn btn--ghost" data-cancel>Cancel</button>
+            <button type="submit" class="btn btn--primary">Save Profile</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Weather modal -->
+<div id="weatherModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="weatherTitle">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__dialog" role="document">
+    <button class="modal__close btn btn--ghost" aria-label="Close" data-close>&times;</button>
+    <div class="container weather">
+      <h3 id="weatherTitle">Weather</h3>
+      <div class="weather__controls">
+        <form id="weatherSearch" class="weather__search" role="search">
+          <input id="weatherQuery" type="search" placeholder="Search city..." aria-label="Search city">
+          <button class="btn btn--primary" type="submit">Search</button>
+        </form>
+        <button id="useMyLocation" class="btn btn--ghost">Use my location</button>
+      </div>
+
+      <div id="weatherResults" class="weather__results">
+        <div class="weather__placeholder">Search a place or use your location to see real-time weather.</div>
+      </div>
+
+      <div class="profile__actions" style="margin-top:16px">
+        <button type="button" class="btn btn--ghost" data-cancel>Cancel</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="bg-light text-gray-500">
+    
+    <!-- Hero Section -->
+    <section class="hero-pattern py-20 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">About FarmFresh Organics</h1>
+            <p class="text-xl max-w-3xl mx-auto">For over three generations, we've been committed to sustainable farming practices that nourish both people and planet.</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://i.pinimg.com/1200x/e6/72/80/e67280a8da5b21ad1a33174406f51086.jpg" alt="Farmers working in a green field during sunset" class="rounded-lg shadow-lg">
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold text-primary mb-6">Our Story</h2>
+                    <p class="mb-4">We are a team of college students from TIT College,bhopal], passionate about using technology to support farmers and improve agriculture. For the Smart India Hackathon, we have developed a web application that helps farmers access useful information about seeds, planting techniques, crop care, and harvesting.
+</p>                    <p class="mb-4">
+Our platform is designed to guide farmers step-by-step—from selecting the right seeds to nurturing plants and harvesting them effectively. By providing easy-to-understand advice and practical tips, we aim to empower farmers with the knowledge they need to increase productivity and make farming more efficient and sustainable.
+</p>
+                
+                    <p>This project reflects our commitment to solving real-world problems and contributing to the agricultural community. We believe that through technology, we can help farmers make informed decisions, reduce risks, and achieve better yields.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Mission -->
+    <section class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6">Our Mission</h2>
+            <p class="text-xl max-w-3xl mx-auto">Our mission is to support farmers by providing them with easy
+                 access to reliable information and practical solutions throughout the farming process. We aim
+                  to empower farmers with knowledge about seeds, planting methods, crop care, and harvesting techniques, 
+                  helping them make informed decisions, improve productivity, and achieve sustainable farming practices. 
+                  Through technology, we strive to make agriculture more efficient, accessible, and beneficial for farming
+                   communities</p>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-primary mb-12">Our Values</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="values-card bg-light p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-leaf text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Sustainability</h3>
+                    <p>We implement farming practices that protect and enhance our natural environment.</p>
+                </div>
+                <div class="values-card bg-light p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-hand-holding-heart text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Quality</h3>
+                    <p>We're committed to delivering the freshest, highest quality organic produce.</p>
+                </div>
+                <div class="values-card bg-light p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Community</h3>
+                    <p>We believe in supporting and strengthening our local community.</p>
+                </div>
+                <div class="values-card bg-light p-6 rounded-lg shadow-md text-center">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-seedling text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Innovation</h3>
+                    <p>We continuously explore new methods to improve our farming practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-16 bg-primary  ">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center  text-white py-12">
+                <div>
+                    <div class="stat-number">500+</div>
+                    <p class="text-lg font-semibold">Acres of Organic Farmland</p>
+                </div>
+                <div>
+                    <div class="stat-number">35+</div>
+                    <p class="text-lg font-semibold">Years of Experience</p>
+                </div>
+                <div>
+                    <div class="stat-number">50+</div>
+                    <p class="text-lg font-semibold">Types of Produce</p>
+                </div>
+                <div>
+                    <div class="stat-number">100%</div>
+                    <p class="text-lg font-semibold">Sustainably Grown</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-primary mb-12">Meet Our Team</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="team-member bg-light p-6 rounded-lg shadow-md text-center">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="James Henderson, founder and head farmer" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">James Henderson</h3>
+                    <p class="text-primary mb-2">Founder & Head Farmer</p>
+                    <p>With over 40 years of farming experience, James leads our operations with wisdom and passion.</p>
+                </div>
+                <div class="team-member bg-light p-6 rounded-lg shadow-md text-center">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" alt="Sarah Henderson, organic farming specialist">
+                    <h3 class="text-xl font-semibold">Sarah Henderson</h3>
+                    <p class="text-primary mb-2">Organic Farming Specialist</p>
+                    <p>Sarah ensures all our practices meet and exceed organic certification standards.</p>
+                </div>
+                <div class="team-member bg-light p-6 rounded-lg shadow-md text-center">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" alt="Michael Chen, sustainability coordinator">
+                    <h3 class="text-xl font-semibold">Michael Chen</h3>
+                    <p class="text-primary mb-2">Sustainability Coordinator</p>
+                    <p>Michael develops and implements our eco-friendly initiatives and renewable energy projects.</p>
+                </div>
+                <div class="team-member bg-light p-6 rounded-lg shadow-md text-center">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="James Henderson, founder and head farmer" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="text-xl font-semibold">James Henderson</h3>
+                    <p class="text-primary mb-2">Founder & Head Farmer</p>
+                    <p>With over 40 years of farming experience, James leads our operations with wisdom and passion.</p>
+                </div>
+                <div class="team-member bg-light p-6 rounded-lg shadow-md text-center">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" alt="Sarah Henderson, organic farming specialist">
+                    <h3 class="text-xl font-semibold">Sarah Henderson</h3>
+                    <p class="text-primary mb-2">Organic Farming Specialist</p>
+                    <p>Sarah ensures all our practices meet and exceed organic certification standards.</p>
+                </div>
+                <div class="team-member bg-light p-6 rounded-lg shadow-md text-center">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" class="w-32 h-32 rounded-full mx-auto mb-4 object-cover" alt="Michael Chen, sustainability coordinator">
+                    <h3 class="text-xl font-semibold">Michael Chen</h3>
+                    <p class="text-primary mb-2">Sustainability Coordinator</p>
+                    <p>Michael develops and implements our eco-friendly initiatives and renewable energy projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-16 bg-primary text-white text-center">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-6">Join Us in Our Mission</h2>
+            <p class="text-xl max-w-3xl mx-auto mb-8">Whether you're a customer, partner, or community member, there are many ways to support sustainable agriculture.</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+               
+                <a href="#" class="border-2 border-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary transition">Visit Our Farm</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class=" text-white py-12 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">FarmFresh Organics</h3>
+                    <p>Sustainable farming for a healthier world.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-accent transition">Home</a></li>
+                        <li><a href="#" class="hover:text-accent transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-accent transition">Products</a></li>
+                        <li><a href="#" class="hover:text-accent transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact Us</h4>
+                    <p>123 Farm Road</p>
+                    <p>Countryside, CA 94566</p>
+                    <p>info@farmfreshorganics.com</p>
+                    <p>(555) 123-4567</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-2xl hover:text-accent transition"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-2xl hover:text-accent transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-2xl hover:text-accent transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-2xl hover:text-accent transition"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+    </footer>
+</div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year"></span> S POWER. All rights reserved.</p>
+  </div>
+</footer>
+  </div>
+</section>
+<!-- Floating Chatbot -->
+<div id="chatbot" style="position:fixed;bottom:20px;right:20px;z-index:9999;font-family:inherit">
+  <button id="chatbotToggle" aria-expanded="false" aria-controls="chatbotPanel" style="background:#2e7d32;color:#fff;border:none;border-radius:999px;width:56px;height:56px;box-shadow:0 6px 16px rgba(0,0,0,.2);cursor:pointer">💬</button>
+  <div id="chatbotPanel" role="dialog" aria-label="Farmer Assistant" aria-hidden="true" style="display:none;position:absolute;bottom:72px;right:0;width:320px;max-height:60vh;background:#1e293b;color:#ffffff;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.25);overflow:hidden">
+    <div style="background:#14532d;color:#fff;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px">
+      <strong style="font-size:14px">Farmer Assistant</strong>
+      <div style="margin-left:auto;display:flex;gap:6px">
+        <button id="chatbotClose" aria-label="Close" style="background:transparent;color:#fff;border:none;font-size:18px;cursor:pointer">×</button>
+      </div>
+    </div>
+    <div id="chatbotMessages" style="padding:10px;overflow:auto;height:260px;background:transparent"></div>
+    <div id="chatbotCamera" style="display:none;padding:10px;border-top:1px solid #334155;background:#0f172a">
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <video id="chatbotVideo" autoplay playsinline style="width:100%;max-height:200px;background:#000;border-radius:8px"></video>
+        <div style="display:flex;gap:8px;justify-content:flex-end">
+          <button id="chatbotCapture" style="background:#22c55e;color:#052e16;border:none;border-radius:8px;padding:6px 10px;cursor:pointer">Capture</button>
+          <button id="chatbotCloseCam" style="background:#334155;color:#fff;border:1px solid #475569;border-radius:8px;padding:6px 10px;cursor:pointer">Close Camera</button>
+        </div>
+      </div>
+    </div>
+    <form id="chatbotForm" style="position:relative;display:flex;gap:8px;padding:10px;border-top:1px solid #eee;align-items:center">
+      <div style="position:relative">
+        <button id="chatbotCameraBtn" type="button" aria-label="Camera options" title="Camera options" style="background:#334155;color:#fff;border:1px solid #475569;border-radius:8px;padding:8px 10px;cursor:pointer">📷</button>
+        <div id="chatbotCamMenu" style="display:none;position:absolute;bottom:48px;left:0;background:#0f172a;color:#fff;border:1px solid #1f2937;border-radius:8px;box-shadow:0 8px 20px rgba(0,0,0,.35);min-width:160px;overflow:hidden">
+          <button id="chatbotOpenCam" type="button" style="display:block;width:100%;text-align:left;background:transparent;color:#fff;border:none;padding:8px 10px;cursor:pointer">Open camera</button>
+          <button id="chatbotUpload" type="button" style="display:block;width:100%;text-align:left;background:transparent;color:#fff;border:none;padding:8px 10px;cursor:pointer;border-top:1px solid #1f2937">Upload photo</button>
+        </div>
+        <input id="chatbotFile" type="file" accept="image/*" style="display:none">
+      </div>
+      <input id="chatbotInput" type="text" placeholder="Ask about seeds, soil, pests…" aria-label="Your question" style="flex:1;border:1px solid #ddd;border-radius:8px;padding:10px" required>
+      <button type="submit" style="background:#2e7d32;color:#fff;border:none;border-radius:8px;padding:0 12px;cursor:pointer">Send</button>
+    </form>
+  </div>
+  <div id="chatbotToast" style="display:none;position:absolute;bottom:72px;right:0;background:#1f2937;color:#fff;padding:8px 10px;border-radius:8px;font-size:12px">Copied</div>
+  <style>
+    #chatbotMessages .msg{margin-bottom:10px;display:flex;gap:8px}
+    #chatbotMessages .msg.user{justify-content:flex-end}
+    #chatbotMessages .bubble{max-width:80%;padding:8px 10px;border-radius:10px;font-size:14px;line-height:1.35}
+    #chatbotMessages .user .bubble{background:#22c55e;color:#052e16}
+    #chatbotMessages .bot .bubble{background:#334155;color:#ffffff;border:1px solid #475569}
+  </style>
+</div>
+
+<style>
+  .crop-seasons {
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+  
+  .season-tabs {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    justify-content: center;
+  }
+  
+  .season-tab {
+    background: #ffffff;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-weight: 600;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .season-tab.active {
+    background: #2e7d32;
+    color: white;
+    border-color: #2e7d32;
+  }
+  
+  .season-tab:hover {
+    border-color: #2e7d32;
+    color: #2e7d32;
+  }
+  
+  .season-tab.active:hover {
+    background: #1b5e20;
+    color: white;
+  }
+  
+  .season-content {
+    display: none;
+  }
+  
+  .season-content.active {
+    display: block;
+  }
+  
+  .season-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+    text-align: center;
+  }
+  
+  .season-desc {
+    color: #6b7280;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-style: italic;
+  }
+  
+  .crops-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .crop-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+    border: 1px solid #e5e7eb;
+  }
+  
+  .crop-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    border-color: #2e7d32;
+  }
+  
+  .crop-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .crop-card h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 0.5rem;
+  }
+  
+  .crop-card p {
+    color: #6b7280;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+  }
+  
+  .crop-price {
+    display: inline-block;
+    background: #2e7d32;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  
+  .general-categories {
+    margin-top: 3rem;
+  }
+  
+  .general-categories h3 {
+    color: #1f2937;
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+
+  /* Crop Category Styles */
+  .crop-category {
+    margin-bottom: 2.5rem;
+  }
+
+  .category-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
+    padding: 0.75rem 1rem;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    border-radius: 8px;
+    border-left: 4px solid #2e7d32;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .crop-category .crops-grid {
+    margin-top: 1rem;
+  }
+
+  .crop-category .crop-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+  }
+
+  .crop-category .crop-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(46, 125, 50, 0.15);
+    border-color: #2e7d32;
+  }
+
+  /* Food Crops specific styling */
+  .crop-category:has(.category-title:contains("Food")) .crop-card {
+    border-left: 3px solid #10b981;
+  }
+
+  /* Oilseed Crops specific styling */
+  .crop-category:has(.category-title:contains("Oilseed")) .crop-card {
+    border-left: 3px solid #f59e0b;
+  }
+
+  /* Cash Crops specific styling */
+  .crop-category:has(.category-title:contains("Cash")) .crop-card {
+    border-left: 3px solid #8b5cf6;
+  }
+
+  /* Alternative approach for category-specific styling */
+  .crop-category .crop-card[data-category="food"] {
+    border-left: 3px solid #10b981;
+  }
+
+  .crop-category .crop-card[data-category="oilseed"] {
+    border-left: 3px solid #f59e0b;
+  }
+
+  .crop-category .crop-card[data-category="cash"] {
+    border-left: 3px solid #8b5cf6;
+  }
+  
+  @media (max-width: 768px) {
+    .season-tabs {
+      flex-direction: column;
+      align-items: center;
+    }
+    
+    .crops-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .crop-seasons {
+      padding: 1.5rem;
+    }
+
+    .category-title {
+      font-size: 1.1rem;
+      padding: 0.5rem 0.75rem;
+    }
+
+    .crop-category {
+      margin-bottom: 2rem;
+    }
+  }
+</style>
+
+<script>
+  // Tab switching functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    const tabs = document.querySelectorAll('.season-tab');
+    const contents = document.querySelectorAll('.season-content');
+    
+    tabs.forEach(tab => {
+      tab.addEventListener('click', function() {
+        const season = this.getAttribute('data-season');
+        
+        // Remove active class from all tabs and contents
+        tabs.forEach(t => t.classList.remove('active'));
+        contents.forEach(c => c.classList.remove('active'));
+        
+        // Add active class to clicked tab and corresponding content
+        this.classList.add('active');
+        document.getElementById(season + '-crops').classList.add('active');
+      });
+    });
+  });
+</script>
+
+<script src="public/js/script.js"></script>
+</body>
+</html>

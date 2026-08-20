@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - S POWER Agriculture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0b1f0e 0%, #1a3d1a 100%);
+  padding: 20px;
+}
+
+.auth-card {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-header h1 {
+  color: #49d17a;
+  font-size: 2.5rem;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.auth-header p {
+  color: #b8d2ad;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #e9f5e3;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  padding: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #e9f5e3;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #49d17a;
+  box-shadow: 0 0 0 3px rgba(73, 209, 122, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #8a9b8a;
+}
+
+.password-toggle {
+  position: relative;
+}
+
+.password-toggle input {
+  padding-right: 50px;
+}
+
+.password-toggle button {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #b8d2ad;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 5px;
+}
+
+.password-toggle button:hover {
+  color: #49d17a;
+}
+
+.auth-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.remember-me input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #49d17a;
+}
+
+.remember-me label {
+  color: #b8d2ad;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.forgot-password {
+  color: #49d17a;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+  color: #32a85c;
+  text-decoration: underline;
+}
+
+.auth-button {
+  background: linear-gradient(135deg, #49d17a, #32a85c);
+  color: #072410;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.auth-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(73, 209, 122, 0.3);
+}
+
+.auth-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.auth-links {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.auth-links p {
+  color: #b8d2ad;
+  margin: 0 0 15px 0;
+}
+
+.auth-links a {
+  color: #49d17a;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.auth-links a:hover {
+  color: #32a85c;
+  text-decoration: underline;
+}
+
+.error-message {
+  background: rgba(255, 107, 107, 0.1);
+  border: 1px solid #ff6b6b;
+  color: #ff6b6b;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  display: none;
+}
+
+.success-message {
+  background: rgba(73, 209, 122, 0.1);
+  border: 1px solid #49d17a;
+  color: #49d17a;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  display: none;
+}
+
+.loading {
+  display: none;
+  text-align: center;
+  color: #b8d2ad;
+}
+
+.loading.show {
+  display: block;
+}
+
+.back-home {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: #b8d2ad;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.back-home:hover {
+  color: #49d17a;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 30px 20px;
+    margin: 10px;
+  }
+  
+  .auth-header h1 {
+    font-size: 2rem;
+  }
+  
+  .auth-options {
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+  }
+}
+</style>
+</head>
+<body>
+<a href="../../index.html" class="back-home">← Back to Home</a>
+
+<div class="auth-container">
+  <div class="auth-card">
+    <div class="auth-header">
+      <h1>S POWER</h1>
+      <p>Welcome back to Agriculture</p>
+    </div>
+
+    <div id="errorMessage" class="error-message"></div>
+    <div id="successMessage" class="success-message"></div>
+
+    <form id="loginForm" class="auth-form">
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group password-toggle">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        <button type="button" id="togglePassword">👁️</button>
+      </div>
+
+      <div class="auth-options">
+        <div class="remember-me">
+          <input type="checkbox" id="rememberMe" name="rememberMe">
+          <label for="rememberMe">Remember me</label>
+        </div>
+        <a href="forgot-password.html" class="forgot-password">Forgot Password?</a>
+      </div>
+
+      <button type="submit" class="auth-button" id="loginButton">
+        <span id="loginText">Sign In</span>
+        <div id="loginLoading" class="loading">Signing in...</div>
+      </button>
+    </form>
+
+    <div class="auth-links">
+      <p>Don't have an account?</p>
+      <a href="register.html">Create Account</a>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const loginForm = document.getElementById('loginForm');
+  const togglePassword = document.getElementById('togglePassword');
+  const passwordInput = document.getElementById('password');
+  const errorMessage = document.getElementById('errorMessage');
+  const successMessage = document.getElementById('successMessage');
+  const loginButton = document.getElementById('loginButton');
+  const loginText = document.getElementById('loginText');
+  const loginLoading = document.getElementById('loginLoading');
+
+  // Password toggle functionality
+  togglePassword.addEventListener('click', function() {
+    const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+    passwordInput.setAttribute('type', type);
+    this.textContent = type === 'password' ? '👁️' : '🙈';
+  });
+
+  // Show error message
+  function showError(message) {
+    errorMessage.textContent = message;
+    errorMessage.style.display = 'block';
+    successMessage.style.display = 'none';
+  }
+
+  // Show success message
+  function showSuccess(message) {
+    successMessage.textContent = message;
+    successMessage.style.display = 'block';
+    errorMessage.style.display = 'none';
+  }
+
+  // Hide messages
+  function hideMessages() {
+    errorMessage.style.display = 'none';
+    successMessage.style.display = 'none';
+  }
+
+  // Set loading state
+  function setLoading(loading) {
+    if (loading) {
+      loginButton.disabled = true;
+      loginText.style.display = 'none';
+      loginLoading.classList.add('show');
+    } else {
+      loginButton.disabled = false;
+      loginText.style.display = 'block';
+      loginLoading.classList.remove('show');
+    }
+  }
+
+  // Login form submission
+  loginForm.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    hideMessages();
+    setLoading(true);
+
+    const formData = new FormData(loginForm);
+    const loginData = {
+      email: formData.get('email'),
+      password: formData.get('password'),
+      rememberMe: formData.get('rememberMe') === 'on'
+    };
+
+    try {
+      const response = await fetch('http://localhost:3000/api/auth/login', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(loginData)
+      });
+
+      const result = await response.json();
+
+      if (response.ok) {
+        // Store user data and token
+        localStorage.setItem('userToken', result.token);
+        localStorage.setItem('userEmail', result.user.email);
+        localStorage.setItem('userName', result.user.first_name + ' ' + result.user.last_name);
+        
+        if (loginData.rememberMe) {
+          localStorage.setItem('rememberMe', 'true');
+        }
+
+        showSuccess('Login successful! Redirecting...');
+        
+        // Redirect to main page after 1.5 seconds
+        setTimeout(() => {
+          window.location.href = '../../index.html';
+        }, 1500);
+      } else {
+        showError(result.message || 'Login failed. Please try again.');
+      }
+    } catch (error) {
+      console.error('Login error:', error);
+      showError('Network error. Please check your connection and try again.');
+    } finally {
+      setLoading(false);
+    }
+  });
+
+  // Check if user is already logged in
+  const userToken = localStorage.getItem('userToken');
+  if (userToken) {
+    // Verify token is still valid
+    fetch('http://localhost:3000/api/auth/verify', {
+      headers: {
+        'Authorization': `Bearer ${userToken}`
+      }
+    })
+    .then(response => {
+      if (response.ok) {
+        // User is already logged in, redirect to main page
+        window.location.href = '../../index.html';
+      }
+    })
+    .catch(error => {
+      console.error('Token verification failed:', error);
+      // Clear invalid token
+      localStorage.removeItem('userToken');
+    });
+  }
+});
+</script>
+</body>
+</html>

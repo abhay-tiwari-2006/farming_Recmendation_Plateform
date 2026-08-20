@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register - S POWER Agriculture</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0b1f0e 0%, #1a3d1a 100%);
+  padding: 20px;
+}
+
+.auth-card {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-header h1 {
+  color: #49d17a;
+  font-size: 2.5rem;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+}
+
+.auth-header p {
+  color: #b8d2ad;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #e9f5e3;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.form-group input {
+  padding: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.3);
+  color: #e9f5e3;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #49d17a;
+  box-shadow: 0 0 0 3px rgba(73, 209, 122, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #8a9b8a;
+}
+
+.form-group input.error {
+  border-color: #ff6b6b;
+}
+
+.password-toggle {
+  position: relative;
+}
+
+.password-toggle input {
+  padding-right: 50px;
+}
+
+.password-toggle button {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #b8d2ad;
+  cursor: pointer;
+  font-size: 1.2rem;
+  padding: 5px;
+}
+
+.password-toggle button:hover {
+  color: #49d17a;
+}
+
+.password-strength {
+  margin-top: 5px;
+  font-size: 0.8rem;
+}
+
+.strength-bar {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 5px;
+}
+
+.strength-fill {
+  height: 100%;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+.strength-weak { background: #ff6b6b; width: 25%; }
+.strength-fair { background: #ffa726; width: 50%; }
+.strength-good { background: #66bb6a; width: 75%; }
+.strength-strong { background: #49d17a; width: 100%; }
+
+.terms-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.terms-checkbox input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #49d17a;
+  margin-top: 2px;
+}
+
+.terms-checkbox label {
+  color: #b8d2ad;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.terms-checkbox a {
+  color: #49d17a;
+  text-decoration: none;
+}
+
+.terms-checkbox a:hover {
+  text-decoration: underline;
+}
+
+.auth-button {
+  background: linear-gradient(135deg, #49d17a, #32a85c);
+  color: #072410;
+  border: none;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.auth-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(73, 209, 122, 0.3);
+}
+
+.auth-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.auth-links {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.auth-links p {
+  color: #b8d2ad;
+  margin: 0 0 15px 0;
+}
+
+.auth-links a {
+  color: #49d17a;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.auth-links a:hover {
+  color: #32a85c;
+  text-decoration: underline;
+}
+
+.error-message {
+  background: rgba(255, 107, 107, 0.1);
+  border: 1px solid #ff6b6b;
+  color: #ff6b6b;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  display: none;
+}
+
+.success-message {
+  background: rgba(73, 209, 122, 0.1);
+  border: 1px solid #49d17a;
+  color: #49d17a;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+  display: none;
+}
+
+.loading {
+  display: none;
+  text-align: center;
+  color: #b8d2ad;
+}
+
+.loading.show {
+  display: block;
+}
+
+.back-home {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: #b8d2ad;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.back-home:hover {
+  color: #49d17a;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .auth-card {
+    padding: 30px 20px;
+    margin: 10px;
+  }
+  
+  .auth-header h1 {
+    font-size: 2rem;
+  }
+}
+</style>
+</head>
+<body>
+<a href="../../index.html" class="back-home">← Back to Home</a>
+
+<div class="auth-container">
+  <div class="auth-card">
+    <div class="auth-header">
+      <h1>S POWER</h1>
+      <p>Join our Agriculture Community</p>
+    </div>
+
+    <div id="errorMessage" class="error-message"></div>
+    <div id="successMessage" class="success-message"></div>
+
+    <form id="registerForm" class="auth-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="firstName">First Name</label>
+          <input type="text" id="firstName" name="firstName" placeholder="Enter first name" required>
+        </div>
+        <div class="form-group">
+          <label for="lastName">Last Name</label>
+          <input type="text" id="lastName" name="lastName" placeholder="Enter last name" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+      </div>
+
+      <div class="form-group password-toggle">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Create a password" required>
+        <button type="button" id="togglePassword">👁️</button>
+        <div class="password-strength">
+          <div id="strengthText">Password strength</div>
+          <div class="strength-bar">
+            <div id="strengthFill" class="strength-fill"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-group password-toggle">
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+        <button type="button" id="toggleConfirmPassword">👁️</button>
+      </div>
+
+      <div class="form-group">
+        <label for="country">Country</label>
+        <input type="text" id="country" name="country" placeholder="Enter your country">
+      </div>
+
+      <div class="terms-checkbox">
+        <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+        <label for="agreeTerms">
+          I agree to the <a href="#" onclick="alert('Terms and Conditions would be displayed here')">Terms and Conditions</a> 
+          and <a href="#" onclick="alert('Privacy Policy would be displayed here')">Privacy Policy</a>
+        </label>
+      </div>
+
+      <button type="submit" class="auth-button" id="registerButton">
+        <span id="registerText">Create Account</span>
+        <div id="registerLoading" class="loading">Creating account...</div>
+      </button>
+    </form>
+
+    <div class="auth-links">
+      <p>Already have an account?</p>
+      <a href="login.html">Sign In</a>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const registerForm = document.getElementById('registerForm');
+  const togglePassword = document.getElementById('togglePassword');
+  const toggleConfirmPassword = document.getElementById('toggleConfirmPassword');
+  const passwordInput = document.getElementById('password');
+  const confirmPasswordInput = document.getElementById('confirmPassword');
+  const errorMessage = document.getElementById('errorMessage');
+  const successMessage = document.getElementById('successMessage');
+  const registerButton = document.getElementById('registerButton');
+  const registerText = document.getElementById('registerText');
+  const registerLoading = document.getElementById('registerLoading');
+  const strengthText = document.getElementById('strengthText');
+  const strengthFill = document.getElementById('strengthFill');
+  const countryInput = document.getElementById('country');
+  const phoneInput = document.getElementById('phone');
+
+  // Password toggle functionality
+  togglePassword.addEventListener('click', function() {
+    const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+    passwordInput.setAttribute('type', type);
+    this.textContent = type === 'password' ? '👁️' : '🙈';
+  });
+
+  toggleConfirmPassword.addEventListener('click', function() {
+    const type = confirmPasswordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+    confirmPasswordInput.setAttribute('type', type);
+    this.textContent = type === 'password' ? '👁️' : '🙈';
+  });
+
+  // Password strength checker
+  function checkPasswordStrength(password) {
+    let strength = 0;
+    let strengthLabel = '';
+
+    if (password.length >= 8) strength += 1;
+    if (/[a-z]/.test(password)) strength += 1;
+    if (/[A-Z]/.test(password)) strength += 1;
+    if (/[0-9]/.test(password)) strength += 1;
+    if (/[^A-Za-z0-9]/.test(password)) strength += 1;
+
+    if (strength < 2) {
+      strengthLabel = 'Weak';
+      strengthFill.className = 'strength-fill strength-weak';
+    } else if (strength < 3) {
+      strengthLabel = 'Fair';
+      strengthFill.className = 'strength-fill strength-fair';
+    } else if (strength < 4) {
+      strengthLabel = 'Good';
+      strengthFill.className = 'strength-fill strength-good';
+    } else {
+      strengthLabel = 'Strong';
+      strengthFill.className = 'strength-fill strength-strong';
+    }
+
+    strengthText.textContent = `Password strength: ${strengthLabel}`;
+  }
+
+  passwordInput.addEventListener('input', function() {
+    checkPasswordStrength(this.value);
+  });
+
+  // Password confirmation validation
+  confirmPasswordInput.addEventListener('input', function() {
+    if (this.value && this.value !== passwordInput.value) {
+      this.classList.add('error');
+    } else {
+      this.classList.remove('error');
+    }
+  });
+
+  // Show error message
+  function showError(message) {
+    errorMessage.textContent = message;
+    errorMessage.style.display = 'block';
+    successMessage.style.display = 'none';
+  }
+
+  // Show success message
+  function showSuccess(message) {
+    successMessage.textContent = message;
+    successMessage.style.display = 'block';
+    errorMessage.style.display = 'none';
+  }
+
+  // Hide messages
+  function hideMessages() {
+    errorMessage.style.display = 'none';
+    successMessage.style.display = 'none';
+  }
+
+  // Set loading state
+  function setLoading(loading) {
+    if (loading) {
+      registerButton.disabled = true;
+      registerText.style.display = 'none';
+      registerLoading.classList.add('show');
+    } else {
+      registerButton.disabled = false;
+      registerText.style.display = 'block';
+      registerLoading.classList.remove('show');
+    }
+  }
+
+  // Country -> dial code mapping (minimal set; extend as needed)
+  const COUNTRY_DIAL_CODES = {
+    'india': '+91',
+    'united states': '+1', 'usa': '+1', 'us': '+1',
+    'united kingdom': '+44', 'uk': '+44',
+    'canada': '+1',
+    'australia': '+61',
+    'germany': '+49',
+    'france': '+33',
+    'italy': '+39',
+    'spain': '+34',
+    'china': '+86',
+    'japan': '+81',
+    'pakistan': '+92',
+    'bangladesh': '+880',
+    'nepal': '+977',
+    'sri lanka': '+94',
+  };
+
+  function getDialCodeForCountry(countryName){
+    if(!countryName) return '';
+    const key = String(countryName).trim().toLowerCase();
+    return COUNTRY_DIAL_CODES[key] || '';
+  }
+
+  function maybePrefixPhoneWithDialCode(){
+    if(!phoneInput || !countryInput) return;
+    const dial = getDialCodeForCountry(countryInput.value);
+    if(!dial) return;
+    const val = phoneInput.value.trim();
+    if(!val){ phoneInput.value = `${dial} `; return; }
+    if(!val.startsWith('+')){ phoneInput.value = `${dial} ${val}`; }
+  }
+  if(countryInput){
+    ['change','blur'].forEach(evt=>countryInput.addEventListener(evt, maybePrefixPhoneWithDialCode));
+  }
+
+  // Form validation
+  function validateForm(formData) {
+    const errors = [];
+
+    if (formData.password !== formData.confirmPassword) {
+      errors.push('Passwords do not match');
+    }
+
+    if (formData.password.length < 8) {
+      errors.push('Password must be at least 8 characters long');
+    }
+
+    if (!formData.agreeTerms) {
+      errors.push('You must agree to the terms and conditions');
+    }
+
+    return errors;
+  }
+
+  // Registration form submission
+  registerForm.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    hideMessages();
+    setLoading(true);
+
+    const formData = new FormData(registerForm);
+    const registerData = {
+      firstName: formData.get('firstName'),
+      lastName: formData.get('lastName'),
+      email: formData.get('email'),
+      phone: formData.get('phone'),
+      password: formData.get('password'),
+      confirmPassword: formData.get('confirmPassword'),
+      country: formData.get('country'),
+      agreeTerms: formData.get('agreeTerms') === 'on'
+    };
+
+    // Client-side validation
+    const validationErrors = validateForm(registerData);
+    if (validationErrors.length > 0) {
+      showError(validationErrors.join('. '));
+      setLoading(false);
+      return;
+    }
+
+    try {
+      const response = await fetch('http://localhost:3000/api/auth/register', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(registerData)
+      });
+
+      const result = await response.json();
+
+      if (response.ok) {
+        showSuccess('Account created successfully! Redirecting to login...');
+        
+        // Redirect to login page after 2 seconds
+        setTimeout(() => {
+          window.location.href = 'login.html';
+        }, 2000);
+      } else {
+        showError(result.message || 'Registration failed. Please try again.');
+      }
+    } catch (error) {
+      console.error('Registration error:', error);
+      showError('Network error. Please check your connection and try again.');
+    } finally {
+      setLoading(false);
+    }
+  });
+
+  // Check if user is already logged in
+  const userToken = localStorage.getItem('userToken');
+  if (userToken) {
+    // Verify token is still valid
+    fetch('http://localhost:3000/api/auth/verify', {
+      headers: {
+        'Authorization': `Bearer ${userToken}`
+      }
+    })
+    .then(response => {
+      if (response.ok) {
+        // User is already logged in, redirect to main page
+        window.location.href = '../../index.html';
+      }
+    })
+    .catch(error => {
+      console.error('Token verification failed:', error);
+      // Clear invalid token
+      localStorage.removeItem('userToken');
+    });
+  }
+});
+</script>
+</body>
+</html>
